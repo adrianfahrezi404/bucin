@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Untuk Jihan, dari Adrian 💛</title>
+
+  <!-- Google Fonts: Poppins (judul bersih & jelas) & Quicksand (isi teks nyaman dibaca) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="locked">
+
+  <!-- Latar belakang kelopak & hati kuning melayang pelan -->
+  <div class="ambient-bg" id="ambientBg" aria-hidden="true"></div>
+
+  <!-- Layer confetti untuk perayaan -->
+  <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+
+  <!-- ===================================================================
+       BAGIAN 1: LAYAR PEMBUKA & KATA SANDI TANGGAL JADIAN
+       =================================================================== -->
+  <div class="opening-screen" id="openingScreen" role="dialog" aria-modal="true" aria-labelledby="openingTitle">
+    <div class="opening-particles" id="openingParticles" aria-hidden="true"></div>
+
+    <div class="opening-card" id="openingCard">
+      <span class="opening-badge">✨ Hadiah Kecil Penuh Sayang</span>
+      <h1 class="opening-title" id="openingTitle">Untuk My Jihan Gueh, dari Mas Yaan</h1>
+      <p class="opening-sub">
+        Ada sedikit cerita dan kejutan manis di dalam sini. Masukkan tanggal spesial kita dulu ya, sayang 💛
+      </p>
+
+      <form class="password-form" id="passwordForm" novalidate>
+        <label class="password-label" for="passwordInput">Kata Sandi (Format: DDMMYYYY)</label>
+        <input
+          type="password"
+          id="passwordInput"
+          class="password-input"
+          inputmode="numeric"
+          maxlength="8"
+          autocomplete="off"
+          placeholder="Contoh: 23102026"
+          aria-describedby="passwordError"
+        />
+        <div class="password-error" id="passwordError" aria-live="polite"></div>
+        <button type="submit" class="btn-primary" id="openGiftBtn">
+          Buka Hadiahmu 💛
+        </button>
+      </form>
+
+      <p class="password-hint">Petunjuk: tanggal jadian kita (hari, bulan, tahun tanpa spasi)</p>
+    </div>
+  </div>
+
+  <!-- ===================================================================
+       TOMBOL MUSIK KECIL DI POJOK KANAN BAWAH
+       =================================================================== -->
+  <button
+    type="button"
+    class="music-fab"
+    id="musicFab"
+    aria-label="Putar atau jeda musik"
+    title="Putar / Jeda Musik"
+  >
+    🎵
+  </button>
+
+  <!-- ===================================================================
+       ISI UTAMA WEBSITE
+       =================================================================== -->
+  <main class="site-content" id="siteContent">
+
+    <!-- =================================================================
+         BAGIAN 2: HITUNG HARI BERSAMA
+         ================================================================= -->
+    <section class="section hero-banner" id="hitung-hari">
+      <div class="sun-card reveal">
+        <span class="section-eyebrow">☀️ Waktu Kita Bersama</span>
+        <h2 class="hero-greeting">Hai, My Jihan Gueh Tersayang 💛</h2>
+        <p class="together-sentence" id="togetherSentence">
+          Sudah <strong id="inlineDays">0</strong> hari kita bersama
+        </p>
+
+        <div class="counter-grid" aria-label="Penghitung waktu bersama">
+          <div class="counter-box">
+            <span class="counter-num" id="countDays">0</span>
+            <span class="counter-label">Hari</span>
+          </div>
+          <div class="counter-box">
+            <span class="counter-num" id="countHours">00</span>
+            <span class="counter-label">Jam</span>
+          </div>
+          <div class="counter-box">
+            <span class="counter-num" id="countMinutes">00</span>
+            <span class="counter-label">Menit</span>
+          </div>
+          <div class="counter-box">
+            <span class="counter-num" id="countSeconds">00</span>
+            <span class="counter-label">Detik</span>
+          </div>
+        </div>
+
+        <p class="since-date" id="sinceDateLabel">
+          Sejak 23 Oktober 2026, pukul 20.09 WIB — dan setiap detiknya selalu berarti.
+        </p>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         BAGIAN 3: PERJALANAN KITA (TIMELINE)
+         ================================================================= -->
+    <section class="section" id="perjalanan-kita">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">🌼 Jejak Cerita</span>
+        <h2 class="section-title">Perjalanan Kita</h2>
+        <p class="section-desc">
+          Beberapa momen kecil yang pelan-pelan berubah jadi bagian paling hangat di hidupku.
+        </p>
+      </div>
+
+      <!-- GANTI CERITA TIMELINE: ubah isi array TIMELINE_MOMENTS di bagian <script> di bawah, atau edit langsung di sini -->
+      <div class="timeline" id="timelineContainer"></div>
+    </section>
+
+    <!-- =================================================================
+         BAGIAN 4: GALERI FOTO POLAROID
+         ================================================================= -->
+    <section class="section" id="galeri-foto">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">📸 Kenangan Manis</span>
+        <h2 class="section-title">Galeri Kita</h2>
+        <p class="section-desc">
+          Klik foto mana saja untuk melihat lebih dekat. Setiap bingkai punya cerita sendiri.
+        </p>
+      </div>
+
+      <p class="gallery-hint">← Geser ke samping untuk melihat foto lainnya →</p>
+
+      <!-- GANTI FOTO GALERI: ubah daftar GALLERY_PHOTOS di bagian <script> di bawah -->
+      <div class="gallery-track" id="galleryTrack"></div>
+
+      <!-- Lightbox modal native menggunakan <dialog closedby="any"> -->
+      <dialog id="photoLightbox" class="lightbox" closedby="any" aria-labelledby="lightboxCaption">
+        <div class="lightbox-body">
+          <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Tutup foto">✕</button>
+          <img src="" alt="" class="lightbox-img" id="lightboxImg" />
+          <h3 class="lightbox-caption" id="lightboxCaption"></h3>
+          <p class="lightbox-sub" id="lightboxSub"></p>
+        </div>
+      </dialog>
+    </section>
+
+    <!-- =================================================================
+         BAGIAN 5: ALASAN AKU SAYANG KAMU (KARTU FLIP)
+         ================================================================= -->
+    <section class="section" id="alasan-sayang">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">💛 6 Dari Sekian Banyak</span>
+        <h2 class="section-title">Alasan Aku Sayang Kamu</h2>
+        <p class="section-desc">
+          Ketuk setiap kartu untuk membaliknya dan baca hal-hal kecil yang selalu bikin aku jatuh cinta lagi.
+        </p>
+      </div>
+
+      <!-- GANTI 6 ALASAN: ubah daftar LOVE_REASONS di bagian <script> di bawah -->
+      <div class="reasons-grid" id="reasonsGrid"></div>
+    </section>
+
+    <!-- =================================================================
+         BAGIAN 6: SURAT CINTA (EFEK TYPEWRITER)
+         ================================================================= -->
+    <section class="section" id="surat-cinta">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">✉️ Dari Hati Adrian</span>
+        <h2 class="section-title">Surat Kecil Untukmu</h2>
+        <p class="section-desc">
+          Sedikit kata yang mungkin jarang sempat aku ucapkan sekaligus, tapi selalu ada di pikiranku.
+        </p>
+      </div>
+
+      <div class="letter-paper reveal" id="letterSection">
+        <div class="letter-seal" aria-hidden="true">💛</div>
+        <div class="letter-text" id="letterText" aria-live="polite"></div>
+        <div class="letter-actions">
+          <button type="button" class="btn-soft" id="skipTypeBtn">Tampilkan semua teks</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         BAGIAN 7: LAGU KITA
+         ================================================================= -->
+    <section class="section" id="lagu-kita">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">🎶 Soundtrack Kita</span>
+        <h2 class="section-title">Lagu Kita</h2>
+        <p class="section-desc">
+          Putar sambil baca halaman ini, biar suasananya makin hangat seperti sore yang tenang.
+        </p>
+      </div>
+
+      <div class="music-card reveal">
+        <div class="vinyl" id="vinylDisc" aria-hidden="true">💛</div>
+        <div>
+          <h3 class="song-title">everything you are</h3>
+          <p class="song-artist">Hindia</p>
+        </div>
+
+        <div class="progress-wrap">
+          <span id="currentTimeLabel">0:00</span>
+          <div class="progress-bar" id="progressBar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <span id="durationLabel">0:00</span>
+        </div>
+
+        <button type="button" class="btn-primary" id="playPauseBtn">
+          ▶ Putar Lagu
+        </button>
+
+        <p class="music-notice" id="musicNotice">
+          File audio belum ditemukan. Letakkan file <strong>everything-you-are.mp3</strong> di folder yang sama dengan file HTML ini, lalu muat ulang halaman ya 🎵
+        </p>
+
+        <!--
+          ==================================================================
+          CARA MENAMBAHKAN FILE LAGU:
+          1. Siapkan file lagu berformat .mp3 (misalnya: everything-you-are.mp3)
+          2. Letakkan file tersebut di folder yang SAMA dengan file index.html ini.
+          3. Jika nama filenya berbeda, ubah atribut src di tag <audio> di bawah.
+          ==================================================================
+        -->
+        <audio id="ourSong" preload="metadata" loop src="everything-you-are.mp3"></audio>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         BAGIAN 8: BAGIAN INTERAKTIF
+         ================================================================= -->
+    <section class="section" id="pertanyaan-spesial">
+      <div class="ask-card reveal">
+        <span class="section-eyebrow">🌻 Satu Pertanyaan Penting</span>
+        <h2 class="ask-question">Jihan, maukah kamu terus bersamaku?</h2>
+        <p class="ask-sub">Jawab dengan jujur ya... (tapi jangan kaget kalau tombol satunya pemalu 🤭)</p>
+
+        <div class="ask-arena" id="askArena">
+          <button type="button" class="btn-primary" id="yesBtn">Mau 💛</button>
+          <button type="button" class="btn-no" id="noBtn">Tidak</button>
+        </div>
+
+        <div class="ask-response" id="askResponse" aria-live="polite">
+          <h3>Yeay!! Makasih ya, My Jihan Gueh 💛</h3>
+          <p>
+            Kamu baru saja bikin Mas Yaan jadi orang paling bahagia hari ini.
+            Ayo kita jalani banyak hari sore yang hangat, tawa yang panjang, dan cerita indah bareng-bareng terus ya!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         BAGIAN 9: KUPON CINTA
+         ================================================================= -->
+    <section class="section" id="kupon-cinta">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">🎟️ Khusus Untuk My Jihan Gueh</span>
+        <h2 class="section-title">Kupon Cinta</h2>
+        <p class="section-desc">
+          Klik tombol klaim kapan saja kamu mau menagihnya ke Mas Yaan (tunjukkan layar ini sebagai bukti ya 💛).
+        </p>
+      </div>
+
+      <!-- GANTI KUPON CINTA: ubah daftar LOVE_COUPONS di bagian <script> di bawah -->
+      <div class="coupons-grid" id="couponsGrid"></div>
+    </section>
+
+    <!-- =================================================================
+         BAGIAN 10: PENUTUP
+         ================================================================= -->
+    <footer class="closing-section" id="penutup">
+      <div class="closing-hearts" id="closingHearts" aria-hidden="true"></div>
+      <div class="closing-inner reveal">
+        <h2 class="closing-title">Aku sayang kamu, My Jihan Gueh 💛 — Mas Yaan</h2>
+        <p class="closing-note">
+          Terima kasih sudah hadir, bertahan, dan membuat hari-hariku terasa seperti cahaya matahari sore yang selalu kunanti.
+        </p>
+        <button type="button" class="btn-soft" id="replayHeartsBtn">
+          Hujani Hati Kuning Lagi 💛
+        </button>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
