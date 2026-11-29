@@ -1,4 +1,4 @@
-# 💛 Website Romantis Satu Halaman — Untuk Jihan, dari Adrian
+# Website Romantis Satu Halaman — Untuk Jihan, dari Adrian
 
 Website romantis satu halaman (*single-page*) bertema kuning hangat seperti cahaya matahari sore, dibuat menggunakan **HTML, CSS, dan JavaScript murni** (tanpa framework dan tanpa `localStorage`).
 
@@ -6,7 +6,7 @@ Proyek ini awalnya dibuat sebagai hadiah kecil dari **Adrian** untuk **Jihan**, 
 
 ---
 
-## ✨ Fitur Utama
+## Fitur Utama
 
 1. **Layar Pembuka & Kata Sandi Tanggal Jadian**
    - Dilengkapi animasi kelopak & hati kuning melayang.
@@ -33,7 +33,7 @@ Proyek ini awalnya dibuat sebagai hadiah kecil dari **Adrian** untuk **Jihan**, 
 
 ---
 
-## 📁 Struktur File
+## Struktur File
 
 ```text
 .
@@ -47,7 +47,7 @@ Proyek ini awalnya dibuat sebagai hadiah kecil dari **Adrian** untuk **Jihan**, 
 
 ---
 
-## 🚀 Cara Menggunakan & Menyesuaikan untuk Pasanganmu
+## Cara Menggunakan & Menyesuaikan untuk Pasanganmu
 
 ### 1. Unduh atau Clone Repository
 ```bash
@@ -86,7 +86,7 @@ Cukup klik dua kali file `index.html` untuk membukanya langsung di Chrome, Edge,
 
 ---
 
-## 🌐 Cara Online-kan Gratis lewat GitHub Pages
+## Cara Online-kan Gratis lewat GitHub Pages
 
 1. Upload seluruh file proyek ke repository GitHub kamu (pastikan repository bersifat **Public**).
 2. Buka tab **Settings** → pilih menu **Pages** di sisi kiri.
@@ -96,7 +96,7 @@ Cukup klik dua kali file `index.html` untuk membukanya langsung di Chrome, Edge,
 
 ---
 
-## 🛠️ Teknologi yang Digunakan
+## Teknologi yang Digunakan
 
 - **HTML5** (semantik, elemen native `<dialog>` & `<audio>`)
 - **CSS3** (Mobile-First, Flexbox & Grid, CSS Variables, Scroll-Driven Animations)
@@ -105,6 +105,6 @@ Cukup klik dua kali file `index.html` untuk membukanya langsung di Chrome, Edge,
 
 ---
 
-## 💛 Lisensi
+## Lisensi
 
 Bebas digunakan, dimodifikasi, dan dibagikan untuk keperluan pribadi atau sebagai hadiah untuk orang tersayang.
