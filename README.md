@@ -40,8 +40,8 @@ Proyek ini awalnya dibuat sebagai hadiah kecil dari **Adrian** untuk **Jihan**, 
 ├── index.html          # Struktur utama halaman website
 ├── style.css           # Tema warna kuning pastel/madu, tata letak responsif & animasi
 ├── script.js           # Data (sandi, tanggal, foto, alasan, surat, kupon) & logika interaktif
-├── everything-you-are.mp3  # File lagu latar (bisa diganti sesuai lagu favoritmu)
-├── *.jpeg / *.jpg      # Koleksi foto untuk bagian Galeri Kita
+├── assets/             # Folder kumpulan foto untuk bagian Galeri Kita (*.jpeg / *.jpg / *.png)
+├── audio/              # Folder file musik latar (everything-you-are.mp3)
 └── README.md           # Dokumentasi proyek
 ```
 
@@ -64,7 +64,7 @@ Buka file `script.js` dan edit bagian **`PENGATURAN UTAMA`** di paling atas:
 | Kata Sandi | `PASSWORD_BENAR` | Ubah ke tanggal spesialmu (format `DDMMYYYY`, misal `"23102026"`). |
 | Tanggal Jadian | `TANGGAL_JADIAN` | Ubah tanggal & jam mulai hitungan (format ISO, misal `"2026-10-23T20:09:00+07:00"`). |
 | Timeline | `TIMELINE_MOMENTS` | Edit tanggal, judul, dan cerita perjalanan kalian. |
-| Galeri Foto | `GALLERY_PHOTOS` | Ganti `src` dengan nama file foto kalian, beserta `caption` dan `sub`. |
+| Galeri Foto | `GALLERY_PHOTOS` | Ganti `src` dengan path foto di folder `assets/` (misal `"assets/foto1.jpg"`), beserta `caption` dan `sub`. |
 | 6 Alasan | `LOVE_REASONS` | Edit 6 alasan sayang (kartu dengan `spesial: true` akan tampil di kotak khusus). |
 | Surat Cinta | `ISI_SURAT_CINTA` | Tulis isi surat cintamu sendiri. |
 | Kupon Cinta | `LOVE_COUPONS` | Ubah atau tambah daftar kupon hadiah. |
@@ -78,8 +78,8 @@ Buka `index.html` lalu sesuaikan teks berikut sesuai namamu dan pasanganmu:
 - Pertanyaan di bagian interaktif & pesan penutup
 
 ### 4. Masukkan Foto & Lagu Sendiri
-- Simpan file foto (`.jpg` / `.jpeg` / `.png`) dan lagu (`.mp3`) di **folder yang sama** dengan `index.html`.
-- Pastikan nama file di folder sama persis dengan yang tertulis di `script.js` dan `index.html`.
+- Simpan semua file foto (`.jpg` / `.jpeg` / `.png`) di dalam folder **`assets/`**, lalu sesuaikan path-nya di `GALLERY_PHOTOS` pada `script.js` (contoh: `assets/foto1.jpg`).
+- Simpan file lagu (`.mp3`) di dalam folder **`audio/`**, lalu sesuaikan atribut `src` pada tag `<audio id="ourSong">` di `index.html` (contoh: `audio/everything-you-are.mp3`).
 
 ### 5. Jalankan di Browser
 Cukup klik dua kali file `index.html` untuk membukanya langsung di Chrome, Edge, Firefox, atau Safari.

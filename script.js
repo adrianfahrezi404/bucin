@@ -66,40 +66,40 @@ function buatPlaceholderFoto(emoji, judul, warna1, warna2) {
   return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
 }
 
-// 4. GALERI FOTO — Menggunakan foto asli yang ada di folder yang sama dengan index.html
+// 4. GALERI FOTO — Menggunakan foto asli yang disimpan di dalam folder assets/
 const GALLERY_PHOTOS = [
   {
-    src: "cantikan bunga atau orangnya.jpeg",
+    src: "assets/cantikan bunga atau orangnya.jpeg",
     alt: "Jihan bersama bunga — cantikan bunga atau orangnya",
     caption: "Cantikan Bunga atau Orangnya?",
     sub: "Nggak perlu mikir dua kali, jelas jauh lebih cantik Jihan daripada bunganya 💐💛"
   },
   {
-    src: "gaya andalan jihan 2 jari.jpeg",
+    src: "assets/gaya andalan jihan 2 jari.jpeg",
     alt: "Gaya andalan Jihan dengan pose 2 jari",
     caption: "Gaya Andalan Jihan: 2 Jari ✌️",
     sub: "Pose wajib andalan kamu yang entah kenapa selalu kelihatan lucu dan manis banget."
   },
   {
-    src: "jihan pake almet.jpeg",
+    src: "assets/jihan pake almet.jpeg",
     alt: "Jihan memakai almamater",
     caption: "Jihan Pake Almet ✨",
     sub: "Keren, anggun, dan tetap gemesin—bangga banget punya kamu yang selalu semangat!"
   },
   {
-    src: "pose lope yang lucu banget.jpeg",
+    src: "assets/pose lope yang lucu banget.jpeg",
     alt: "Pose lope Jihan yang lucu banget",
     caption: "Pose Lope yang Lucu Banget 🫶",
     sub: "Hati kecil dari tangan kamu ini sukses bikin hatiku ikutan meleleh tiap kali lihat fotonya."
   },
   {
-    src: "senyum ala jihan.jpeg",
+    src: "assets/senyum ala jihan.jpeg",
     alt: "Senyum manis khas ala Jihan",
     caption: "Senyum Ala Jihan ☀️",
     sub: "Senyum khas yang selalu jadi obat capek paling ampuh dan bikin hari terasa hangat."
   },
   {
-    src: "jihan praktek.jpeg",
+    src: "assets/jihan praktek.jpeg",
     alt: "Jihan sedang praktek",
     caption: "Jihan Lagi Praktek 🩺✨",
     sub: "Keren banget pas lagi serius praktek—selalu bangga lihat kamu sungguh-sungguh ngejar cita-cita!"
